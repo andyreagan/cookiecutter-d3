@@ -1,0 +1,5 @@
+/* Project styles. Bootstrap is imported in src/main.js; add your own here. */
+
+#myfigure {
+  margin-top: 2rem;
+}

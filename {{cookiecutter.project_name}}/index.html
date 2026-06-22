@@ -1,29 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{{cookiecutter.project_name}}</title>
-    <meta name="description" content="{{cookiecutter.project_description}}">
-    <meta name="author" content="{{cookiecutter.name}}">
-
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="{{cookiecutter.project_description}}" />
+    <meta name="author" content="{{cookiecutter.name}}" />
   </head>
   <body>
-
-    <div class="container">    
-      <div class="row">
-	<div class="col-sm-6 offset-sm-3">
-	  <div id="myfigure">
-	  </div> <!-- col -->
-	</div> <!-- col -->
-      </div> <!-- row -->
-    </div> <!-- container -->
-    
-    <script src="js/jquery.js"></script>
-    <script src="js/bootstrap.js"></script>
-    <script src="js/d3.js"></script>    
-    <script src="js/app.js"></script>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
